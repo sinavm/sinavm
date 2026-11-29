@@ -1,5 +1,15 @@
 [
   {
+    "id": 5316,
+    "text": "کانفیگ وایرگارد Amnezia Vpn\nدنیارو از زاویه دیگه ببینید\n[Interface]\nPrivateKey = 4CZ0G4cFzcP2I1uI8WytEYAZ20dHORSS35yyvChUcHA=\nJc = 4\nJmin = 40\nJmax = 70\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\nAddress = 10.66.64.6/32\nDNS = 1.1.1.1, 8.8.8.8\n[Peer]\nPublicKey = PuF1kApaM0qavOX0iir0BhMMhZLBf1zgIEZ1v4JvqE4=\nPresharedKey = Cbgnv1S7/WBMANYsal/C2FRcOlb2ZEbvAEQWrTxnQy8=\nEndpoint = 91.149.218.48:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n[Interface]\nPrivateKey = INzAcKCs8Wslunwu5K8xhbJc+ce2uzlbqENFuQnL9mQ=\nJc = 4\nJmin = 40\nJmax = 70\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\nAddress = 10.66.64.15/32\nDNS = 1.1.1.1, 8.8.8.8\n[Peer]\nPublicKey = gIv5os9rbs7CMwoLYfpdNoXXCFEh59Z+HdNVR5yP7kA=\nPresharedKey = gT6ZFhOBrxIw37BKJdg8UBA8s7wK14vq6PqRoQH2hzo=\nEndpoint = 37.143.131.212:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n〽〽〽〽\nکانفیگ بالا رو یکی بزنید روش کپی میشه\nحالا برید داخل برنامه Amnezia\nروی + بعلاوه بزنید\nکانفیگ رو وارد قسمت insert key کنید\nبعد از وارد کردن دکمه Continue رو بزنید\n〽〽〽〽〽\nنصب برنامه :\nIphone        Google play\n〽〽〽〽〽\nخرید اشتراک",
+    "preview": "کانفیگ وایرگارد Amnezia Vpn",
+    "title": "کانفیگ وایرگارد Amnezia Vpn",
+    "date": 1795964448,
+    "date_label": "2026-11-29 15:00",
+    "link": "https://t.me/sinavm/5316",
+    "media": null
+  },
+  {
     "id": 5315,
     "text": "Express VPN اختصاصی\nEmail: sinavm@otona.uk\nنصب برنامه :\n𝗔𝗻𝗱𝗿𝗼𝗶𝗱         𝗶𝗼𝘀",
     "preview": "Express VPN اختصاصی",
@@ -139,21 +149,6 @@
       "filename": "5296.jpg",
       "url": "media/5296.jpg",
       "download_url": "https://sinavm.github.io/sinavm/media/5296.jpg"
-    }
-  },
-  {
-    "id": 5295,
-    "text": "ری اکشن نداشت این غول بیابونی؟\nآموزش استفاده از بهترین سرورها:\nوقتی روشن میکنید ، چند ثانیه صبر کنید\nمطابق عکس روی رنگ زرد بزنید\nمرحله بعد روی رنگ قرمز بزنید\nاینجا میتونید دستی انتخاب کنید\nنکته : بعد از دوبار انتخاب کانفیگ\nکانفیگ رو خاموش روشن کنید.\nجهت استفاده از\nمیتونید از Hiddify استفاده کنید.\nیچیز دیگه :\nچه من باشم و چه نباشم تا ابد این پروژه فعاله\nGithub",
-    "preview": "ری اکشن نداشت این غول بیابونی؟",
-    "title": "ری اکشن نداشت این غول بیابونی؟",
-    "date": 1794906513,
-    "date_label": "2026-11-17 09:08",
-    "link": "https://t.me/sinavm/5295",
-    "media": {
-      "type": "photo",
-      "filename": "5295.jpg",
-      "url": "media/5295.jpg",
-      "download_url": "https://sinavm.github.io/sinavm/media/5295.jpg"
     }
   }
 ]
