@@ -99,6 +99,19 @@
     <meta name="twitter:description" content="دانلود برنامه Amnezia VPN و دریافت کانفیگ رایگان؛ آموزش وارد کردن کلید، انتخاب سرور و اتصال در اندروید، آیفون، ویندوز و مک.">
     <meta name="twitter:image" content="https://sinavm.github.io/sinavm/logo/sinavm_logo.jpg?v=20261118-share2">
     <meta name="twitter:image:alt" content="لوگوی رسمی SiNAVM">
+<style id="sinavm-faq-shared">
+        .faq-list { margin-top: 15px; }
+        .faq-header { width: 100%; text-align: right; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); padding: 15px; color: var(--text-main); font-family: inherit; font-size: .92rem; font-weight: 500; border-radius: 12px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; transition: background .3s, border-color .3s; margin-bottom: 8px; }
+        .faq-header:hover, .faq-header.active { background: rgba(255,255,255,0.08); border-color: var(--glass-border); }
+        .faq-header i { flex: 0 0 auto; transition: transform .3s; color: var(--accent); }
+        .faq-header.active i { transform: rotate(180deg); }
+        .faq-body { max-height: 0; overflow: hidden; transition: max-height .3s ease; color: var(--text-mute); font-size: .9rem; line-height: 1.9; }
+        .faq-body p { padding: 8px 15px 14px; margin: 0; }
+        .faq-related { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.08); color: var(--text-mute); font-size: .88rem; line-height: 1.9; }
+        .faq-related a { color: var(--accent); text-decoration: none; }
+        .faq-related a:hover { text-decoration: underline; }
+        @media (prefers-reduced-motion: reduce) { .faq-header, .faq-header i, .faq-body { transition: none; } }
+    </style>
 </head>
 <body>
     <div class="top-bar"><a href="https://sinavm.github.io/sinavm/" class="home-link"><i class="fas fa-home"></i><span>صفحه اصلی</span></a></div>
@@ -139,14 +152,16 @@
                 <li>برای اتصال، دکمه <strong>Connect</strong> را بزنید.</li>
              </ol>
         </div>
-        <section class="card" aria-labelledby="amnezia-faq">
-            <h2 id="amnezia-faq">پرسش‌های رایج درباره کانفیگ Amnezia</h2>
-            <h3>چطور کانفیگ را در Amnezia وارد کنم؟</h3>
-            <p>برنامه را باز کنید، روی علامت + بزنید، کلید کپی‌شده را در بخش Insert Key قرار دهید و Continue را انتخاب کنید. سپس وضعیت اتصال را بررسی کنید.</p>
-            <h3>برای چه دستگاه‌هایی لینک دانلود وجود دارد؟</h3>
-            <p>در این صفحه لینک‌های App Store، Google Play و فایل نصب ویندوز و macOS قرار داده شده‌اند. برای امنیت، نسخه‌های جدید را از صفحه رسمی سازنده نیز بررسی کنید.</p>
-            <h3>آیا کانفیگ رایگان همیشه وصل می‌ماند؟</h3>
-            <p>خیر. ظرفیت و دسترس‌پذیری سرورهای عمومی ممکن است تغییر کند؛ این صفحه تضمین سرعت یا پایداری دائمی ارائه نمی‌کند.</p>
+        <section class="card faq-section" aria-labelledby="amnezia-faq">
+            <div class="section-title" style="border-color: var(--accent);"><i class="fas fa-circle-question" style="color: var(--accent);"></i><h2 id="amnezia-faq" style="margin:0;font-size:1.2rem;">پرسش‌های رایج درباره Amnezia</h2></div>
+            <div class="faq-list">
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="amz-faq-1"><span>چطور کانفیگ را در برنامه Amnezia وارد کنم؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="amz-faq-1" role="region"><p>روی پرچم سرور موردنظر بزنید تا کانفیگ کپی شود. سپس در Amnezia روی علامت + بزنید، گزینه واردکردن کلید (Insert Key) را انتخاب کنید، متن را جای‌گذاری کنید و Continue را بزنید. پس از اضافه‌شدن پروفایل، اتصال را فعال کنید.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="amz-faq-2"><span>اگر کانفیگ وارد نشد یا اتصال برقرار نشد چه کنم؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="amz-faq-2" role="region"><p>مطمئن شوید کل متن کانفیگ، از [Interface] تا آخرین خط، کپی شده باشد. برنامه را به‌روز کنید، اینترنت دستگاه را تغییر دهید و دوباره امتحان کنید. اگر مشکل ادامه داشت، سرور دیگری را انتخاب کنید؛ ممکن است سرور موقتاً در دسترس نباشد.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="amz-faq-3"><span>این کانفیگ‌ها روی چه دستگاه‌هایی قابل استفاده‌اند؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="amz-faq-3" role="region"><p>لینک‌های دانلود این صفحه برای iPhone، Android، Windows و macOS قرار داده شده‌اند. نسخه برنامه را از فروشگاه رسمی یا وب‌سایت رسمی Amnezia دریافت کنید و مراحل واردکردن کانفیگ را در همان برنامه انجام دهید.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="amz-faq-4"><span>آیا کانفیگ رایگان همیشه فعال و پرسرعت است؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="amz-faq-4" role="region"><p>خیر. ظرفیت سرور، شلوغی شبکه، اپراتور و محدودیت‌های ارتباطی روی سرعت و پایداری اثر می‌گذارند. دسترس‌پذیری سرورهای عمومی ممکن است تغییر کند و اتصال دائمی تضمین‌شده نیست.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="amz-faq-5"><span>آیا کانفیگ‌های این صفحه اختصاصی و محرمانه‌اند؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="amz-faq-5" role="region"><p>خیر؛ کانفیگ‌های این صفحه برای استفاده عمومی منتشر شده‌اند. برای حساب‌های حساس، کارهای سازمانی یا نیاز به دسترسی شخصی، از کانفیگ اختصاصی با کلیدهای منحصربه‌فرد استفاده کنید.</p></div></div>
+            </div>
+            <p class="faq-related">برای روش اتصال دیگر، <a href="https://sinavm.github.io/sinavm/wireguard">راهنمای WireGuard</a> را ببینید؛ برای سایر ابزارها هم به <a href="https://sinavm.github.io/sinavm/">صفحه اصلی SiNAVM</a> برگردید.</p>
         </section>
         <div class="card vip-card"><h2 style="margin: 0; font-size: 1.4rem;">سرویس VIP اختصاصی</h2><p style="color: var(--text-mute); font-size: 0.9rem; margin: 10px 0;">تجربه اینترنت بدون مرز با آی‌پی ثابت و سرعت پایدار</p><a href="https://t.me/sinvt" class="vip-btn" style="margin-top: 15px;"><span>خرید اشتراک VIP</span><i class="fas fa-arrow-left"></i></a></div>
         <footer><div style="margin-bottom: 10px;"> </div><div><a href="https://t.me/sinavm">Design & Config by SiNAVM</a><br><div style="margin-top: 5px; font-size: 0.7rem;">بازدید کل: <span id="visit-count">...</span></div></div><nav class="sinavm-legal-footer" aria-label="پیوندهای حقوقی" style="margin:12px auto 0;padding:12px 8px;border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:.85rem;line-height:2;"><a href="https://sinavm.github.io/sinavm/legal_pages/about.html" rel="noopener noreferrer">درباره ما</a> | <a href="https://sinavm.github.io/sinavm/user-rights.html" rel="noopener noreferrer">منشور حقوق کاربران</a> | <a href="https://sinavm.github.io/sinavm/legal_pages/terms.html" rel="noopener noreferrer">شرایط استفاده</a></nav></footer>
@@ -241,5 +256,31 @@
             updateCooldownDisplay();
         });
     </script>
-<a href="https://t.me/sinavm" rel="noopener noreferrer" class="floating-tg-btn" title="کانال تلگرام" aria-label="ورود به کانال تلگرام SiNAVM"><i class="fab fa-telegram-plane"></i></a></body>
+<a href="https://t.me/sinavm" rel="noopener noreferrer" class="floating-tg-btn" title="کانال تلگرام" aria-label="ورود به کانال تلگرام SiNAVM"><i class="fab fa-telegram-plane"></i></a>
+    <script id="sinavm-faq-behavior">
+        document.querySelectorAll('.faq-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const panel = document.getElementById(header.getAttribute('aria-controls'));
+                const opening = header.getAttribute('aria-expanded') !== 'true';
+                document.querySelectorAll('.faq-header[aria-expanded="true"]').forEach(other => {
+                    if (other !== header) {
+                        other.setAttribute('aria-expanded', 'false');
+                        other.classList.remove('active');
+                        const otherPanel = document.getElementById(other.getAttribute('aria-controls'));
+                        if (otherPanel) otherPanel.style.maxHeight = null;
+                    }
+                });
+                header.setAttribute('aria-expanded', String(opening));
+                header.classList.toggle('active', opening);
+                if (panel) panel.style.maxHeight = opening ? panel.scrollHeight + 'px' : null;
+            });
+        });
+        window.addEventListener('resize', () => {
+            document.querySelectorAll('.faq-header[aria-expanded="true"]').forEach(header => {
+                const panel = document.getElementById(header.getAttribute('aria-controls'));
+                if (panel) panel.style.maxHeight = panel.scrollHeight + 'px';
+            });
+        });
+    </script>
+</body>
 </html>
