@@ -124,8 +124,8 @@
             <p id="server-instruction" style="text-align: center; color: var(--text-mute); margin-top:-10px; margin-bottom: 20px; font-size: 0.9rem;">روی پرچم کشور مورد نظر کلیک کنید تا کانفیگ کپی شود.</p>
             <p id="cooldown-timer"></p>
             <div class="server-grid">
-                <div class="server-card" onclick="copyConfig(event, '🇳🇱')"><span class="server-flag">🇳🇱</span></div>
-                <div class="server-card" onclick="copyConfig(event, '🇧🇬')"><span class="server-flag">🇧🇬</span></div>
+                <div class="server-card" onclick="copyConfig(event, '🇫🇷')"><span class="server-flag">🇫🇷</span></div>
+                <div class="server-card" onclick="copyConfig(event, '🇨🇭')"><span class="server-flag">🇨🇭</span></div>
                 <div class="server-card" onclick="copyConfig(event, '🇳🇱2')"><span class="server-flag">🇳🇱</span></div>
             </div>
         </div>
@@ -157,9 +157,9 @@
     <div id="toast" class="toast"></div>
     <script>
         const configs = {
-            '🇳🇱': 'vpn://eyJjb25maWdfdmVyc2lvbiI6IDEuMCwgImFwaV9lbmRwb2ludCI6ICJodHRwczovL2FiYjZkYzAxZWExODJmOWJkLmF3c2dsb2JhbGFjY2VsZXJhdG9yLmNvbS9hcGkvdjEvcmVxdWVzdC9hd2cvIiwgInByb3RvY29sIjogImF3ZyIsICJuYW1lIjogIkBzaW5hdm0gLTEiLCAiZGVzY3JpcHRpb24iOiAiVGVsZWdyYW0gU2lOQVZNIiwgImFwaV9rZXkiOiAiWWtTbE9OMmEucDJ6OEtPME5BUHB2TklvdmNCOUdxdE45d3FUcXdDNUcifQ==',
-            '🇧🇬': 'vpn://eyJjb25maWdfdmVyc2lvbiI6IDEuMCwgImFwaV9lbmRwb2ludCI6ICJodHRwczovLzk5LjgzLjIzNC4xMzcvYXBpL3YxL3JlcXVlc3QvYXdnLyIsICJwcm90b2NvbCI6ICJhd2ciLCAibmFtZSI6ICJAc2luYXZtIC0yIiwgImRlc2NyaXB0aW9uIjogIlRlbGVncmFtIFNpTkFWTSIsICJhcGlfa2V5IjogInBscVl6T1hnLldqNDF2eHlxekhnZjdxTXoxNlhnRmVZUXcxbXlHbm1lIn0=',
-            '🇳🇱2': 'vpn://eyJjb25maWdfdmVyc2lvbiI6IDEuMCwgImFwaV9lbmRwb2ludCI6ICJodHRwczovL2FiYjZkYzAxZWExODJmOWJkLmF3c2dsb2JhbGFjY2VsZXJhdG9yLmNvbS9hcGkvdjEvcmVxdWVzdC9hd2cvIiwgInByb3RvY29sIjogImF3ZyIsICJuYW1lIjogIkBzaW5hdm0gLTMiLCAiZGVzY3JpcHRpb24iOiAiVGVsZWdyYW0gU2lOQVZNIiwgImFwaV9rZXkiOiAiNzU4WmM1Zm0uSjMwbGFtbkEzWHJtZjk3YnFLaEI1akZ2Z2FpRWRXcWsifQ=='
+            '🇫🇷': "[Interface]\nPrivateKey = 4CZ0G4cFzcP2I1uI8WytEYAZ20dHORSS35yyvChUcHA=\nJc = 4\nJmin = 40\nJmax = 70\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\nAddress = 10.66.64.6/32\nDNS = 1.1.1.1, 8.8.8.8\n#sinavm\n[Peer]\nPublicKey = PuF1kApaM0qavOX0iir0BhMMhZLBf1zgIEZ1v4JvqE4=\nPresharedKey = Cbgnv1S7/WBMANYsal/C2FRcOlb2ZEbvAEQWrTxnQy8=\nEndpoint = 91.149.218.48:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25",
+            '🇨🇭': "[Interface]\nPrivateKey = INzAcKCs8Wslunwu5K8xhbJc+ce2uzlbqENFuQnL9mQ=\nJc = 4\nJmin = 40\nJmax = 70\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\nAddress = 10.66.64.15/32\nDNS = 1.1.1.1, 8.8.8.8\n#sinavm\n[Peer]\nPublicKey = gIv5os9rbs7CMwoLYfpdNoXXCFEh59Z+HdNVR5yP7kA=\nPresharedKey = gT6ZFhOBrxIw37BKJdg8UBA8s7wK14vq6PqRoQH2hzo=\nEndpoint = 37.143.131.212:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25",
+            '🇳🇱2': "[Interface]\nPrivateKey = CAr7SXPJBnUOSQQ7l2mTh2c5F1l/8VxQPg+4ysravXQ=\nJc = 4\nJmin = 40\nJmax = 70\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\nAddress = 10.66.64.53/32\nDNS = 1.1.1.1, 8.8.8.8\n#sinavm\n[Peer]\nPublicKey = 6Du0zehPwYRQtv+IdEF3jcIrWzj3EVAxukb2gWv1oxI=\nPresharedKey = rnCSfWRgbUL1mWxt0d9UXU/Ub14isjfImBbAEXxCWrE=\nEndpoint = 150.129.9.150:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25"
         };
         let cooldownInterval = null;
         function showToast(message) {
