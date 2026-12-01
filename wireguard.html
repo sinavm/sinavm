@@ -161,10 +161,50 @@
     <div id="toast" class="toast"></div>
     <script>
         const configs = {
-            'Netherlands': ['[Interface]\\nPrivateKey = CAr7SXPJBnUOSQQ7l2mTh2c5F1l/8VxQPg+4ysravXQ=\\nAddress = 10.66.64.53/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = 6Du0zehPwYRQtv+IdEF3jcIrWzj3EVAxukb2gWv1oxI=\\nPresharedKey = rnCSfWRgbUL1mWxt0d9UXU/Ub14isjfImBbAEXxCWrE=\\nEndpoint = 150.129.9.150:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25'],
-            'France': ['[Interface]\\nPrivateKey = 4CZ0G4cFzcP2I1uI8WytEYAZ20dHORSS35yyvChUcHA=\\nAddress = 10.66.64.6/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = PuF1kApaM0qavOX0iir0BhMMhZLBf1zgIEZ1v4JvqE4=\\nPresharedKey = Cbgnv1S7/WBMANYsal/C2FRcOlb2ZEbvAEQWrTxnQy8=\\nEndpoint = 91.149.218.48:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25'],
-            'Switzerland': ['[Interface]\\nPrivateKey = INzAcKCs8Wslunwu5K8xhbJc+ce2uzlbqENFuQnL9mQ=\\nAddress = 10.66.64.15/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = gIv5os9rbs7CMwoLYfpdNoXXCFEh59Z+HdNVR5yP7kA=\\nPresharedKey = gT6ZFhOBrxIw37BKJdg8UBA8s7wK14vq6PqRoQH2hzo=\\nEndpoint = 37.143.131.212:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25'],
-            'Sweden': ['[Interface]\\nPrivateKey = ICr3esbIqzhrUdlBG/UAc0FceIT3Wee0G5FZMrZDImw=\\nAddress = 10.66.64.13/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = lQjuT3VFD1DDwyp2Ikrvrebbmbed74oIQNYB1ulF3DA=\\nPresharedKey = KgxjRpA92Ug9vOORAW4UMCkSMhA63LG1dVc9GmSwlus=\\nEndpoint = 185.186.78.62:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25']
+            'Netherlands': [`[Interface]
+PrivateKey = CAr7SXPJBnUOSQQ7l2mTh2c5F1l/8VxQPg+4ysravXQ=
+Address = 10.66.64.53/32
+DNS = 1.1.1.1, 8.8.8.8
+#sinavm
+[Peer]
+PublicKey = 6Du0zehPwYRQtv+IdEF3jcIrWzj3EVAxukb2gWv1oxI=
+PresharedKey = rnCSfWRgbUL1mWxt0d9UXU/Ub14isjfImBbAEXxCWrE=
+Endpoint = 150.129.9.150:51820
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25`],
+            'France': [`[Interface]
+PrivateKey = 4CZ0G4cFzcP2I1uI8WytEYAZ20dHORSS35yyvChUcHA=
+Address = 10.66.64.6/32
+DNS = 1.1.1.1, 8.8.8.8
+#sinavm
+[Peer]
+PublicKey = PuF1kApaM0qavOX0iir0BhMMhZLBf1zgIEZ1v4JvqE4=
+PresharedKey = Cbgnv1S7/WBMANYsal/C2FRcOlb2ZEbvAEQWrTxnQy8=
+Endpoint = 91.149.218.48:51820
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25`],
+            'Switzerland': [`[Interface]
+PrivateKey = INzAcKCs8Wslunwu5K8xhbJc+ce2uzlbqENFuQnL9mQ=
+Address = 10.66.64.15/32
+DNS = 1.1.1.1, 8.8.8.8
+#sinavm
+[Peer]
+PublicKey = gIv5os9rbs7CMwoLYfpdNoXXCFEh59Z+HdNVR5yP7kA=
+PresharedKey = gT6ZFhOBrxIw37BKJdg8UBA8s7wK14vq6PqRoQH2hzo=
+Endpoint = 37.143.131.212:51820
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25`],
+            'Sweden': [`[Interface]
+PrivateKey = ICr3esbIqzhrUdlBG/UAc0FceIT3Wee0G5FZMrZDImw=
+Address = 10.66.64.13/32
+DNS = 1.1.1.1, 8.8.8.8
+#sinavm
+[Peer]
+PublicKey = lQjuT3VFD1DDwyp2Ikrvrebbmbed74oIQNYB1ulF3DA=
+PresharedKey = KgxjRpA92Ug9vOORAW4UMCkSMhA63LG1dVc9GmSwlus=
+Endpoint = 185.186.78.62:51820
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25`]
         };
         let cooldownInterval = null;
         function showToast(message) {
