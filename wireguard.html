@@ -102,6 +102,19 @@
     <meta name="twitter:description" content="راهنمای دریافت و راه‌اندازی کانفیگ‌های WireGuard در برنامه Amnezia VPN؛ همراه با مسیرهای اتصال و نکات استفاده.">
     <meta name="twitter:image" content="https://sinavm.github.io/sinavm/logo/sinavm_logo.jpg?v=20261118-share2">
     <meta name="twitter:image:alt" content="لوگوی رسمی SiNAVM">
+<style id="sinavm-faq-shared">
+        .faq-list { margin-top: 15px; }
+        .faq-header { width: 100%; text-align: right; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); padding: 15px; color: var(--text-main); font-family: inherit; font-size: .92rem; font-weight: 500; border-radius: 12px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; transition: background .3s, border-color .3s; margin-bottom: 8px; }
+        .faq-header:hover, .faq-header.active { background: rgba(255,255,255,0.08); border-color: var(--glass-border); }
+        .faq-header i { flex: 0 0 auto; transition: transform .3s; color: var(--accent); }
+        .faq-header.active i { transform: rotate(180deg); }
+        .faq-body { max-height: 0; overflow: hidden; transition: max-height .3s ease; color: var(--text-mute); font-size: .9rem; line-height: 1.9; }
+        .faq-body p { padding: 8px 15px 14px; margin: 0; }
+        .faq-related { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.08); color: var(--text-mute); font-size: .88rem; line-height: 1.9; }
+        .faq-related a { color: var(--accent); text-decoration: none; }
+        .faq-related a:hover { text-decoration: underline; }
+        @media (prefers-reduced-motion: reduce) { .faq-header, .faq-header i, .faq-body { transition: none; } }
+    </style>
 </head>
 <body>
     <div class="top-bar"><a href="https://sinavm.github.io/sinavm/" class="home-link"><i class="fas fa-home"></i><span>صفحه اصلی</span></a></div>
@@ -139,18 +152,20 @@
                 <li>داخل برنامه Amnezia، روی آیکون <strong>+</strong> بزنید.</li>
                 <li>کانفیگ کپی شده را در قسمت <code>Insert Key</code> جای‌گذاری (Paste) کنید.</li>
                 <li>بعد از وارد کردن، دکمه <strong>Continue</strong> را بزنید.</li>
-                <li>سپس <strong>حتماً</strong> تیک گزینه زیر را برای مقابله با فیلترینگ فعال کنید: <br>✅ <strong style="color: var(--gold);">Enable WireGuard obfuscation</strong></li>
+                <li>در صورت پشتیبانی سرور و نسخه برنامه، گزینه زیر را نیز فعال کنید: <br>✅ <strong style="color: var(--gold);">Enable WireGuard obfuscation</strong></li>
             </ol>
         </div>
-        <section class="card" aria-labelledby="wireguard-faq">
-            <h2 id="wireguard-faq">پرسش‌های رایج درباره کانفیگ WireGuard</h2>
-            <h3>چرا برای اتصال از برنامه Amnezia استفاده می‌شود؟</h3>
-            <p>این صفحه کلیدهای WireGuard را برای واردکردن در کلاینت Amnezia ارائه می‌کند. پس از نصب نسخه رسمی برنامه، کلید را وارد و پروفایل را ذخیره کنید؛ گزینه‌های قابل استفاده به نسخه کلاینت و تنظیم سرور بستگی دارند.</p>
-            <h3>اگر WireGuard وصل نشد چه چیزی را بررسی کنم؟</h3>
-            <p>ابتدا تاریخ و ساعت دستگاه، دسترسی شبکه به UDP و صحت واردکردن کلید را بررسی کنید. اگر سرور و نسخه برنامه از WireGuard obfuscation پشتیبانی می‌کنند، گزینه مربوط را طبق راهنمای همین صفحه فعال کنید؛ فعال‌کردن آن در هر ترکیب سرور و کلاینت تضمین اتصال نیست.</p>
-            <h3>آیا سرعت و پایداری کانفیگ تضمین شده است؟</h3>
-            <p>خیر. ظرفیت سرور، مسیر اپراتور، محدودیت UDP و ازدحام شبکه بر نتیجه اثر می‌گذارند. کانفیگ‌های عمومی ممکن است در زمان‌های مختلف کیفیت متفاوتی داشته باشند.</p>
-            <p>برای انتخاب روش دیگر اتصال، <a href="https://sinavm.github.io/sinavm/amnezia">راهنمای Amnezia VPN</a> و <a href="https://sinavm.github.io/sinavm/">صفحه اصلی SiNAVM</a> را ببینید.</p>
+        <section class="card faq-section" aria-labelledby="wireguard-faq">
+            <div class="section-title" style="border-color: var(--accent);"><i class="fas fa-circle-question" style="color: var(--accent);"></i><h2 id="wireguard-faq" style="margin:0;font-size:1.2rem;">پرسش‌های رایج درباره WireGuard</h2></div>
+            <div class="faq-list">
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="wg-faq-1"><span>چطور کانفیگ WireGuard را در Amnezia وارد کنم؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="wg-faq-1" role="region"><p>روی پرچم کشور موردنظر بزنید تا متن کانفیگ کپی شود. در برنامه Amnezia روی + بزنید، Insert Key را انتخاب کنید، کانفیگ را جای‌گذاری کنید و Continue را بزنید. پس از ذخیره پروفایل، می‌توانید اتصال را برقرار کنید.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="wg-faq-2"><span>آیا می‌توانم از این کانفیگ‌ها در کلاینت رسمی WireGuard استفاده کنم؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="wg-faq-2" role="region"><p>این‌ها کانفیگ‌های متنی استاندارد WireGuard هستند و در کلاینت سازگار WireGuard نیز قابل واردکردن‌اند. با این حال، گزینه‌های اختصاصی مانند obfuscation فقط در کلاینت‌ها و سرورهایی کار می‌کنند که از آن پشتیبانی کنند.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="wg-faq-3"><span>چه زمانی باید WireGuard obfuscation را فعال کنم؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="wg-faq-3" role="region"><p>اگر از Amnezia استفاده می‌کنید و گزینه Enable WireGuard obfuscation در تنظیمات پروفایل نمایش داده می‌شود، فقط زمانی آن را فعال کنید که سرور و نسخه کلاینت شما از این قابلیت پشتیبانی کنند. این گزینه در همه سرورها یا کلاینت‌های WireGuard وجود ندارد.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="wg-faq-4"><span>اگر اتصال برقرار نشد چه مواردی را بررسی کنم؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="wg-faq-4" role="region"><p>ابتدا مطمئن شوید کل کانفیگ کامل کپی شده، تاریخ و ساعت دستگاه درست است و برنامه اجازه ایجاد اتصال VPN دارد. شبکه دیگری را امتحان کنید و در صورت نیاز سرور دیگری را انتخاب کنید. محدودیت UDP یا اختلال موقت سرور نیز می‌تواند مانع اتصال شود.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="wg-faq-5"><span>سرعت و پایداری این سرورها تضمین شده است؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="wg-faq-5" role="region"><p>خیر. کیفیت اتصال به ظرفیت سرور، مسیر اپراتور، شلوغی شبکه و محدودیت‌های UDP بستگی دارد. سرورهای عمومی ممکن است در بعضی زمان‌ها کند یا موقتاً خارج از دسترس باشند.</p></div></div>
+                <div class="faq-item"><button class="faq-header" type="button" aria-expanded="false" aria-controls="wg-faq-6"><span>آیا این کانفیگ‌ها خصوصی هستند؟</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-body" id="wg-faq-6" role="region"><p>خیر؛ کانفیگ‌های این صفحه عمومی‌اند. برای استفاده حساس یا شخصی، از سرور و کلیدهای اختصاصی استفاده کنید و کلید خصوصی خود را در اختیار دیگران قرار ندهید.</p></div></div>
+            </div>
+            <p class="faq-related">برای روش اتصال جایگزین، <a href="https://sinavm.github.io/sinavm/amnezia">راهنمای Amnezia VPN</a> و برای سایر ابزارها <a href="https://sinavm.github.io/sinavm/">صفحه اصلی SiNAVM</a> را ببینید.</p>
         </section>
         <div class="card vip-card"><h2 style="margin: 0; font-size: 1.4rem;">سرویس VIP اختصاصی</h2><p style="color: var(--text-mute); font-size: 0.9rem; margin: 10px 0;">تجربه اینترنت بدون مرز با آی‌پی ثابت و سرعت پایدار</p><a href="https://t.me/sinvt" class="vip-btn" style="margin-top: 15px;"><span>خرید اشتراک VIP</span><i class="fas fa-arrow-left"></i></a></div>
         <footer><div style="margin-bottom: 10px;"> </div><div><a href="https://t.me/sinavm">Design & Config by SiNAVM</a><br><div style="margin-top: 5px; font-size: 0.7rem;">بازدید کل: <span id="visit-count">...</span></div></div><nav class="sinavm-legal-footer" aria-label="پیوندهای حقوقی" style="margin:12px auto 0;padding:12px 8px;border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:.85rem;line-height:2;"><a href="https://sinavm.github.io/sinavm/legal_pages/about.html" rel="noopener noreferrer">درباره ما</a> | <a href="https://sinavm.github.io/sinavm/user-rights.html" rel="noopener noreferrer">منشور حقوق کاربران</a> | <a href="https://sinavm.github.io/sinavm/legal_pages/terms.html" rel="noopener noreferrer">شرایط استفاده</a></nav></footer>
@@ -286,5 +301,31 @@ PersistentKeepalive = 25`]
             updateCooldownDisplay();
         });
     </script>
-<a href="https://t.me/sinavm" rel="noopener noreferrer" class="floating-tg-btn" title="کانال تلگرام" aria-label="ورود به کانال تلگرام SiNAVM"><i class="fab fa-telegram-plane"></i></a></body>
+<a href="https://t.me/sinavm" rel="noopener noreferrer" class="floating-tg-btn" title="کانال تلگرام" aria-label="ورود به کانال تلگرام SiNAVM"><i class="fab fa-telegram-plane"></i></a>
+    <script id="sinavm-faq-behavior">
+        document.querySelectorAll('.faq-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const panel = document.getElementById(header.getAttribute('aria-controls'));
+                const opening = header.getAttribute('aria-expanded') !== 'true';
+                document.querySelectorAll('.faq-header[aria-expanded="true"]').forEach(other => {
+                    if (other !== header) {
+                        other.setAttribute('aria-expanded', 'false');
+                        other.classList.remove('active');
+                        const otherPanel = document.getElementById(other.getAttribute('aria-controls'));
+                        if (otherPanel) otherPanel.style.maxHeight = null;
+                    }
+                });
+                header.setAttribute('aria-expanded', String(opening));
+                header.classList.toggle('active', opening);
+                if (panel) panel.style.maxHeight = opening ? panel.scrollHeight + 'px' : null;
+            });
+        });
+        window.addEventListener('resize', () => {
+            document.querySelectorAll('.faq-header[aria-expanded="true"]').forEach(header => {
+                const panel = document.getElementById(header.getAttribute('aria-controls'));
+                if (panel) panel.style.maxHeight = panel.scrollHeight + 'px';
+            });
+        });
+    </script>
+</body>
 </html>
