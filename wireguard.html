@@ -126,11 +126,10 @@
             <p id="server-instruction" style="text-align: center; color: var(--text-mute); margin-top:-10px; margin-bottom: 20px; font-size: 0.9rem;">روی پرچم کشور مورد نظر کلیک کنید تا کانفیگ کپی شود.</p>
             <p id="cooldown-timer"></p>
             <div class="server-grid">
-                  <div class="server-card" onclick="copyConfig(event, 'Turkey')"><span class="server-flag">🇹🇷</span><span class="server-name">Turkey</span></div>
-                  <div class="server-card" onclick="copyConfig(event, 'United Kingdom')"><span class="server-flag">🇬🇧</span><span class="server-name">United Kingdom</span></div>
-                  <div class="server-card" onclick="copyConfig(event, 'Germany')"><span class="server-flag">🇩🇪</span><span class="server-name">Germany</span></div>
+                  <div class="server-card" onclick="copyConfig(event, 'Netherlands')"><span class="server-flag">🇳🇱</span><span class="server-name">Netherlands</span></div>
                   <div class="server-card" onclick="copyConfig(event, 'France')"><span class="server-flag">🇫🇷</span><span class="server-name">France</span></div>
                   <div class="server-card" onclick="copyConfig(event, 'Switzerland')"><span class="server-flag">🇨🇭</span><span class="server-name">Switzerland</span></div>
+                  <div class="server-card" onclick="copyConfig(event, 'Sweden')"><span class="server-flag">🇸🇪</span><span class="server-name">Sweden</span></div>
             </div>
         </div>
         <div class="card warning-box"><i class="fas fa-exclamation-triangle"></i><div><strong>توجه:</strong> کانفیگ‌های رایگان به دلیل استفاده عمومی، تضمین سرعت و پایداری دائمی ندارند. برای بهترین کیفیت، از سرویس VIP استفاده کنید.</div></div>
@@ -162,12 +161,10 @@
     <div id="toast" class="toast"></div>
     <script>
         const configs = {
-            'Netherlands': ['[Interface]\nPrivateKey = cLHba4Lv1zqvIZCI8EEZNN+HbjbNpZdg8lw4c5oYjHM=\nAddress = 10.2.0.2/32\nDNS = 10.2.0.1\n[Peer]\n# sinavm\nPublicKey = jSrxQTLrvNPkljpa+F0OZT53mgTTwQA65oTMkqf382A=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 46.29.25.4:51820'],
-            'Turkey': ['[Interface]\nPrivateKey = uMqxwhec6x75fmypG6SwwmyTHxMHk+27VbP/CtI9qXI=\nAddress = 10.2.0.2/32\nDNS = 10.2.0.1\n[Peer]\n#sinavm\nPublicKey = QtI8q0njcsux4dz6dflWE9t+0LIGACDrxUx3iGApY1k=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 130.195.216.66:51820'],
-            'United Kingdom': ['[Interface]\nPrivateKey = iFb4tRwZ4l5UfdwJo7/QvQXnmc1ulu5JDbLG+Chcs3s=\nAddress = 10.2.0.2/32\nDNS = 10.2.0.1\n[Peer]\n#sinavm\nPublicKey = HX/4IL6C4iz2i2NGLb6OeOb+qYJHFejbYn7/oTmHDmg=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 188.240.57.226:51820'],
-            'Germany': ['[Interface]\nPrivateKey = 2BkqB4E/t6BQ0c/7zwtAdQSfZv225Pw7BLNJqTDDm0M=\nAddress = 10.2.0.2/32\nDNS = 10.2.0.1\n[Peer]\n#sinavm\nPublicKey = 9+CorlxrTsQR7qjIOVKsEkk8Z7UUS5WT3R1ccF7a0ic=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 194.126.177.14:51820'],
-            'France': ['[Interface]\nPrivateKey = YBSWd9joJxzpztkYknlKabTl03SbUUgN6h88qsMsO30=\nAddress = 10.2.0.2/32\nDNS = 10.2.0.1\n[Peer]\n# sinavm\nPublicKey = 73brgycS3YnRLfa2pZCHiXjIDJv6L091uSEDzFW88UI=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 79.127.169.1:51820'],
-            'Switzerland': ['[Interface]\nPrivateKey = aDsOW4bEAUUMeOUOKAE0ZrNR/B2bMqD+xGCxzd5uN1k=\nAddress = 10.2.0.2/32\nDNS = 10.2.0.1\n[Peer]\n# sinavm\nPublicKey = gTQp+FBWOlQc6zqsZj8mT5qDZfDv688UY5RnUoBgIlo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 66.234.146.98:51820']
+            'Netherlands': ['[Interface]\\nPrivateKey = CAr7SXPJBnUOSQQ7l2mTh2c5F1l/8VxQPg+4ysravXQ=\\nAddress = 10.66.64.53/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = 6Du0zehPwYRQtv+IdEF3jcIrWzj3EVAxukb2gWv1oxI=\\nPresharedKey = rnCSfWRgbUL1mWxt0d9UXU/Ub14isjfImBbAEXxCWrE=\\nEndpoint = 150.129.9.150:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25'],
+            'France': ['[Interface]\\nPrivateKey = 4CZ0G4cFzcP2I1uI8WytEYAZ20dHORSS35yyvChUcHA=\\nAddress = 10.66.64.6/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = PuF1kApaM0qavOX0iir0BhMMhZLBf1zgIEZ1v4JvqE4=\\nPresharedKey = Cbgnv1S7/WBMANYsal/C2FRcOlb2ZEbvAEQWrTxnQy8=\\nEndpoint = 91.149.218.48:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25'],
+            'Switzerland': ['[Interface]\\nPrivateKey = INzAcKCs8Wslunwu5K8xhbJc+ce2uzlbqENFuQnL9mQ=\\nAddress = 10.66.64.15/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = gIv5os9rbs7CMwoLYfpdNoXXCFEh59Z+HdNVR5yP7kA=\\nPresharedKey = gT6ZFhOBrxIw37BKJdg8UBA8s7wK14vq6PqRoQH2hzo=\\nEndpoint = 37.143.131.212:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25'],
+            'Sweden': ['[Interface]\\nPrivateKey = ICr3esbIqzhrUdlBG/UAc0FceIT3Wee0G5FZMrZDImw=\\nAddress = 10.66.64.13/32\\nDNS = 1.1.1.1, 8.8.8.8\\n#sinavm\\n[Peer]\\nPublicKey = lQjuT3VFD1DDwyp2Ikrvrebbmbed74oIQNYB1ulF3DA=\\nPresharedKey = KgxjRpA92Ug9vOORAW4UMCkSMhA63LG1dVc9GmSwlus=\\nEndpoint = 185.186.78.62:51820\\nAllowedIPs = 0.0.0.0/0, ::/0\\nPersistentKeepalive = 25']
         };
         let cooldownInterval = null;
         function showToast(message) {
