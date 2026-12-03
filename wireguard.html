@@ -139,7 +139,9 @@
             <p id="server-instruction" style="text-align: center; color: var(--text-mute); margin-top:-10px; margin-bottom: 20px; font-size: 0.9rem;">روی پرچم کشور مورد نظر کلیک کنید تا کانفیگ کپی شود.</p>
             <p id="cooldown-timer"></p>
             <div class="server-grid">
-                  <div class="server-card" onclick="copyConfig(event, 'France')"><span class="server-flag">🇫🇷</span><span class="server-name">France</span></div>
+                <div class="server-card" onclick="copyConfig(event, 'Netherlands')"><span class="server-flag">🇳🇱</span><span class="server-name">Netherlands</span></div>
+                <div class="server-card" onclick="copyConfig(event, 'France')"><span class="server-flag">🇫🇷</span><span class="server-name">France</span></div>
+                <div class="server-card" onclick="copyConfig(event, 'Switzerland')"><span class="server-flag">🇨🇭</span><span class="server-name">Switzerland</span></div>
             </div>
         </div>
         <div class="card warning-box"><i class="fas fa-exclamation-triangle"></i><div><strong>توجه:</strong> کانفیگ‌های رایگان به دلیل استفاده عمومی، تضمین سرعت و پایداری دائمی ندارند. برای بهترین کیفیت، از سرویس VIP استفاده کنید.</div></div>
@@ -174,8 +176,37 @@
     <div id="toast" class="toast"></div>
     <script>
         const configs = {
+            'Netherlands': [`[Interface]
+PrivateKey = WMowDwfVV/lfeeV+egDp7+MjsBJjtYPRJ0dakv7NDHQ=
+Jc = 4
+Jmin = 40
+Jmax = 70
+S1 = 0
+S2 = 0
+H1 = 1
+H2 = 2
+H3 = 3
+H4 = 4
+Address = 10.66.64.57/32
+DNS = 1.1.1.1, 8.8.8.8
+#sinavm
+[Peer]
+PublicKey = 6Du0zehPwYRQtv+IdEF3jcIrWzj3EVAxukb2gWv1oxI=
+PresharedKey = VwbRnDTLaa41Hs0LdHR67bOUnmIKEYrWeIF2hA+7h4Y=
+Endpoint = 150.129.9.150:51820
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25`],
             'France': [`[Interface]
 PrivateKey = oGAy9Ubl5SA7nbRKZxzc5Yz5UJpLAC+vq8t2ULQbqlw=
+Jc = 4
+Jmin = 40
+Jmax = 70
+S1 = 0
+S2 = 0
+H1 = 1
+H2 = 2
+H3 = 3
+H4 = 4
 Address = 10.66.64.6/32
 DNS = 1.1.1.1, 8.8.8.8
 #sinavm
@@ -183,6 +214,26 @@ DNS = 1.1.1.1, 8.8.8.8
 PublicKey = PuF1kApaM0qavOX0iir0BhMMhZLBf1zgIEZ1v4JvqE4=
 PresharedKey = N1hyGBYP1f+W8NIVdi5svXCocgcnApNTMSCHNMnTYfU=
 Endpoint = 91.149.218.48:51820
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25`],
+            'Switzerland': [`[Interface]
+PrivateKey = INzAcKCs8Wslunwu5K8xhbJc+ce2uzlbqENFuQnL9mQ=
+Jc = 4
+Jmin = 40
+Jmax = 70
+S1 = 0
+S2 = 0
+H1 = 1
+H2 = 2
+H3 = 3
+H4 = 4
+Address = 10.66.64.15/32
+DNS = 1.1.1.1, 8.8.8.8
+#sinavm
+[Peer]
+PublicKey = gIv5os9rbs7CMwoLYfpdNoXXCFEh59Z+HdNVR5yP7kA=
+PresharedKey = gT6ZFhOBrxIw37BKJdg8UBA8s7wK14vq6PqRoQH2hzo=
+Endpoint = 37.143.131.212:51820
 AllowedIPs = 0.0.0.0/0, ::/0
 PersistentKeepalive = 25`]
         };
