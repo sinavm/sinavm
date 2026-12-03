@@ -1,14 +1,9 @@
 # Patent and Intellectual Property Notice
 
-No patent license, covenant not to sue, or other patent permission is granted
-by repository access or by the repository's proprietary license, except to
-the extent a separate written agreement expressly grants one.
+This repository is licensed under the Apache License, Version 2.0, for materials owned by SiNAVM or otherwise authorized for licensing by SiNAVM.
 
-This notice applies only to patent rights SiNAVM actually owns or is
-authorized to license. It does not withdraw or narrow any patent license
-already granted under a third-party or component-specific license, and it
-does not override mandatory law.
+For materials covered by Apache License 2.0, the patent license in Section 3 of that License applies according to its terms. This notice does not grant any additional patent license, covenant not to sue, or other patent permission beyond the rights expressly granted under applicable licenses.
 
-No statement is made here that any particular patent exists, is valid, or is
-owned by SiNAVM. Patent ownership and freedom-to-operate questions require
-separate investigation.
+Third-party materials remain subject to their own licenses and notices. This notice does not claim ownership of third-party patents or materials.
+
+No statement is made here that any particular patent exists, is valid, or is owned by SiNAVM. Patent ownership and freedom-to-operate questions require separate investigation.
