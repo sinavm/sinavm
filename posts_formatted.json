@@ -1,7 +1,17 @@
 [
   {
+    "id": 5330,
+    "text": "خنجربه شیرنمیزنید، یدونه ری اکشنه",
+    "preview": "خنجربه شیرنمیزنید، یدونه ری اکشنه",
+    "title": "خنجربه شیرنمیزنید، یدونه ری اکشنه",
+    "date": 1797013235,
+    "date_label": "2026-12-11 18:20",
+    "link": "https://t.me/sinavm/5330",
+    "media": null
+  },
+  {
     "id": 5329,
-    "text": "اشتراک اختصاصی V2ray\niاستفاده از ساب‌لینک روی (لینک) بزنیدi\niخرید اشتراک",
+    "text": "پایان حجم\nاشتراک اختصاصی V2ray\niاستفاده از ساب‌لینک روی (لینک) بزنیدi\niخرید اشتراک",
     "preview": "کانفیگ V2Ray",
     "title": "کانفیگ V2Ray",
     "date": 1796918283,
@@ -133,16 +143,6 @@
     "date": 1796034354,
     "date_label": "2026-11-30 10:25",
     "link": "https://t.me/sinavm/5317",
-    "media": null
-  },
-  {
-    "id": 5316,
-    "text": "کانفیگ وایرگارد Amnezia Vpn\nدنیارو از زاویه دیگه ببینید\n[Interface]\nPrivateKey = 4CZ0G4cFzcP2I1uI8WytEYAZ20dHORSS35yyvChUcHA=\nJc = 4\nJmin = 40\nJmax = 70\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\nAddress = 10.66.64.6/32\nDNS = 1.1.1.1, 8.8.8.8\n[Peer]\nPublicKey = PuF1kApaM0qavOX0iir0BhMMhZLBf1zgIEZ1v4JvqE4=\nPresharedKey = Cbgnv1S7/WBMANYsal/C2FRcOlb2ZEbvAEQWrTxnQy8=\nEndpoint = 91.149.218.48:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n[Interface]\nPrivateKey = INzAcKCs8Wslunwu5K8xhbJc+ce2uzlbqENFuQnL9mQ=\nJc = 4\nJmin = 40\nJmax = 70\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\nAddress = 10.66.64.15/32\nDNS = 1.1.1.1, 8.8.8.8\n[Peer]\nPublicKey = gIv5os9rbs7CMwoLYfpdNoXXCFEh59Z+HdNVR5yP7kA=\nPresharedKey = gT6ZFhOBrxIw37BKJdg8UBA8s7wK14vq6PqRoQH2hzo=\nEndpoint = 37.143.131.212:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25\n〽〽〽〽\nکانفیگ بالا رو یکی بزنید روش کپی میشه\nحالا برید داخل برنامه Amnezia\nروی + بعلاوه بزنید\nکانفیگ رو وارد قسمت insert key کنید\nبعد از وارد کردن دکمه Continue رو بزنید\n〽〽〽〽〽\nنصب برنامه :\nIphone        Google play\n〽〽〽〽〽\nخرید اشتراک",
-    "preview": "کانفیگ وایرگارد Amnezia Vpn",
-    "title": "کانفیگ وایرگارد Amnezia Vpn",
-    "date": 1795964448,
-    "date_label": "2026-11-29 15:00",
-    "link": "https://t.me/sinavm/5316",
     "media": null
   }
 ]
